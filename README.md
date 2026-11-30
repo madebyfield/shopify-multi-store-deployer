@@ -1,5 +1,7 @@
 # Multi Store Merge GitHub Action for Shopify
 
+> This is Field's fork of [jamiemccleave/shopify-multi-store-deployer](https://github.com/jamiemccleave/shopify-multi-store-deployer), originally created by [Jamie McCleave](https://github.com/jamiemccleave). See [Credits](#credits).
+
 This GitHub action is designed to automate the process of merging changes between branches in Shopify repositories. It handles specific file checkout and commit operations, focusing on the unique structure of Shopify themes and their configuration files.
 
 The action works based on the following rules:
@@ -103,4 +105,7 @@ with:
 ## Workflow
 
 The action operates by merging changes from the specified 'from' branch into the 'to' branch. During the merge process, specific files related to Shopify theme configurations (e.g., template JSON files, section JSON files, locale JSON files, and settings_data.json) are selectively checked out and added to the commit, providing a granular control over the merge operation.
-```
+
+## Credits
+
+This action was originally created by [Jamie McCleave](https://github.com/jamiemccleave) as [shopify-multi-store-deployer](https://github.com/jamiemccleave/shopify-multi-store-deployer). This fork is maintained by [Field](https://github.com/madebyfield) and adds changes such as merging new locale keys (`merge_locale_keys`).
