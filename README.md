@@ -26,7 +26,7 @@ jobs:
         uses: actions/checkout@v2
 
       - name: Shopify Multi Store Deployer
-        uses: jamiemccleave/shopify-multi-store-deployer@v2.0
+        uses: madebyfield/shopify-multi-store-deployer@v3.1
         with:
           from_branch: "master"
           to_branch: "stores/store-name/master-region"
